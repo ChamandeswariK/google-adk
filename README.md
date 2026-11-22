@@ -16,6 +16,13 @@ All agents use the `gemini-3.5-flash` model.
 | `combined_tool_agents` | One agent with a function tool, Google Search, code execution and Tavily together |
 | `course_enroll_refund_agent` | A course refund assistant that reads and writes a SQLite database and keeps state between turns |
 
+### Structured output
+
+| Folder | What it shows |
+| --- | --- |
+| `structured_output_agent` | Pulls a student's name, email, courses of interest and budget out of an enquiry message |
+| `ticket_classifier_agent` | Sorts support messages into a ticket with category, urgency and whether a human is needed |
+
 ## Setup
 
 Requires Python 3.11+.
